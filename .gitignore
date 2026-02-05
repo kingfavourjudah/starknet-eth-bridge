@@ -1,0 +1,40 @@
+# Cairo/Scarb
+target/
+Scarb.lock
+
+# Starknet Foundry
+.snfoundry_cache/
+
+# Solidity/Foundry
+solidity/out/
+solidity/cache/
+solidity/broadcast/
+
+# Dependencies
+solidity/lib/
+
+# Local deployment files
+.l1_deployment
+.l2_deployment
+.starkli-wallets/
+.sncast/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+/tmp/
